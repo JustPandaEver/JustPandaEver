@@ -1,10 +1,10 @@
 <h1 align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+JustPandaEver!;" />
+<img src="https://readme-typing-svg.demolab.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+JustPandaEver!;" alt="Hi There! I'm JustPandaEver!" />
 </h1>
 <h3 align="center">Programmer</h3>
 <hr/>
 <br/>
-<img align="right" alt="coding" width="400" src="https://miro.medium.com/v2/resize:fit:700/format:webp/1*mUahTQdRR4e4MJLLtJkjbw.gif">
+<img align="right" alt="animated illustration of a person coding" width="400" src="https://miro.medium.com/v2/resize:fit:700/format:webp/1*mUahTQdRR4e4MJLLtJkjbw.gif">
 <p align="left">
 <img src="https://komarev.com/ghpvc/?username=JustPandaEver&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
@@ -26,8 +26,8 @@
 <div align="center">
 <table border="0">
 <tr>
-<td><img width="320" src="https://github-readme-streak-stats-salesp07.vercel.app/?user=JustPandaEver&count_private=true&theme=react&border_radius=10&size_weight=0.4&count_weight=10" alt="streak stats"/></td>
-<td><img width="320" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=JustPandaEver&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.4&count_weight=10&exclude_repo=github-readme-stats" alt="streak stats"/></td>
+<td><img width="320" src="https://github-readme-streak-stats-salesp07.vercel.app/?user=JustPandaEver&theme=react&border_radius=10" alt="GitHub streak statistics"/></td>
+<td><img width="320" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=JustPandaEver&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.4&count_weight=10" alt="Most used languages"/></td>
 </tr>
 </table>
 </div>
